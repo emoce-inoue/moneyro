@@ -1,16 +1,18 @@
+const mediaQuerySP = window.matchMedia('(max-width: 767px)');
+const isSP = mediaQuerySP.matches;
+
 const triggerMenu = () => {
   const openButton = document.querySelector('.l-header__open-button');
   const closeButton = document.querySelector('.l-header__close-button');
   const dialog = document.querySelector('.l-menu');
   const dialogInner = document.querySelector('.l-menu__content');
-  const isSP = window.matchMedia('(max-width: 767px)');
 
   if (!openButton || !closeButton || !dialog || !dialogInner) {
     return;
   }
 
   const openDialog = () => {
-    if (!isSP.matches || dialog.open) {
+    if (!isSP || dialog.open) {
       return;
     }
 
@@ -51,7 +53,7 @@ const triggerMenu = () => {
   };
 
   const handleResize = () => {
-    if (!isSP.matches && dialog.open) {
+    if (!isSP && dialog.open) {
       dialog.close();
       dialog.classList.remove('l-menu--open');
       openButton.setAttribute('aria-expanded', 'false');
@@ -70,12 +72,10 @@ const triggerMenu = () => {
     });
   });
 
-  isSP.addEventListener('change', handleResize);
+  mediaQuerySP.addEventListener('change', handleResize);
 };
 
 const triggerCta = () => {
-  const isSP = window.matchMedia('(max-width: 767px)').matches;
-
   if (isSP) {
     const cta = document.querySelector('.p-top__cta');
     const hero = document.querySelector('.p-top__hero');
