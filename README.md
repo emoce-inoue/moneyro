@@ -52,7 +52,6 @@ src/
 ├── index.html          # トップページ
 ├── thanks.html         # サンクスページ
 └── solicitation-policy.html   # 販売方針ページ
-```
 
 ## ページの追加
 
