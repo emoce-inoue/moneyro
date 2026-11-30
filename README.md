@@ -51,8 +51,7 @@ src/
 ├── images/             # 画像ファイル。全ページから images/ で参照する
 ├── index.html          # トップページ
 ├── thanks.html         # サンクスページ
-└── sales-policy.html   # 販売方針ページ
-```
+└── solicitation-policy.html   # 販売方針ページ
 
 ## ページの追加
 
