@@ -68,7 +68,13 @@ const triggerMenu = () => {
 
   dialog.querySelectorAll('a').forEach((link) => {
     link.addEventListener('click', () => {
-      closeDialog();
+      const url = new URL(link.href);
+
+      const isSamePage = url.origin === location.origin && url.pathname === location.pathname && url.search === location.search;
+
+      if (isSamePage && link.getAttribute('href').includes('#')) {
+        closeDialog();
+      }
     });
   });
 

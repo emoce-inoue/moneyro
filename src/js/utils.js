@@ -28,22 +28,47 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   const anchorLink = document.querySelector('.js-anchor-link');
+
   if (anchorLink) {
     const anchorLinkHeight = anchorLink.offsetHeight;
     const links = document.querySelectorAll('.js-scroll-link');
+
     links.forEach((link) => {
       link.addEventListener('click', (event) => {
-        event.preventDefault();
-        const targetId = link.getAttribute('href').substring(1);
+        const url = new URL(link.href);
+
+        // 別ページへのリンクは通常どおり遷移
+        if (url.origin !== location.origin || url.pathname !== location.pathname || url.search !== location.search) {
+          return;
+        }
+
+        const targetId = url.hash.substring(1);
+
         if (targetId === '') {
+          if (!link.getAttribute('href').includes('#')) {
+            return;
+          }
+
+          event.preventDefault();
+
           window.scrollTo({
             top: 0,
             behavior: 'smooth',
           });
           return;
         }
+
         const targetElement = document.getElementById(targetId);
+
+        // 対象の要素が存在しない場合は処理しない
+        if (!targetElement) {
+          return;
+        }
+
+        event.preventDefault();
+
         const targetPosition = targetElement.getBoundingClientRect().top + window.scrollY - anchorLinkHeight;
+
         window.scrollTo({
           top: targetPosition,
           behavior: 'smooth',
