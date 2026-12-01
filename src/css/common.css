@@ -358,7 +358,6 @@
   clip-path: polygon(50% 88%, 0% 0%, 100% 0%);
 }
 
-
 @media screen and (max-width: 767px) {
   .l-nav__list-link::after {
     content: '';
@@ -600,7 +599,9 @@
     aspect-ratio: 481/90;
     font-size: min(calc(29 * var(--fluid-ratio-max)), calc(29 * var(--rem-ratio)));
     box-shadow: var(--shadow-cta-pc);
-    transition: translate .2s ease, box-shadow .2s ease;
+    transition:
+      translate 0.2s ease,
+      box-shadow 0.2s ease;
   }
 }
 

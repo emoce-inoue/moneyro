@@ -382,7 +382,7 @@
 
   .p-thanks__request-content {
     inline-size: min(calc(846 * var(--fluid-ratio-max)), 846px);
-    margin-block: min(calc(23 * var(--fluid-ratio-max)), 23px) min(calc(52 * var(--fluid-ratio-max)), 52px);;
+    margin-block: min(calc(23 * var(--fluid-ratio-max)), 23px) min(calc(52 * var(--fluid-ratio-max)), 52px);
     padding-block: min(calc(25 * var(--fluid-ratio-max)), 25px) min(calc(34 * var(--fluid-ratio-max)), 34px);
     border-radius: var(--rounded-lg);
   }
