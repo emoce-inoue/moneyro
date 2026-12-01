@@ -66,13 +66,11 @@ const triggerMenu = () => {
   openButton.addEventListener('click', openDialog);
   closeButton.addEventListener('click', closeDialog);
 
-  dialog.querySelectorAll('a').forEach((link) => {
+  dialog.querySelectorAll('a[href*="#"]').forEach((link) => {
     link.addEventListener('click', () => {
-      const url = new URL(link.href);
+      const isSamePage = link.origin === location.origin && link.pathname === location.pathname && link.search === location.search && link.hash !== '';
 
-      const isSamePage = url.origin === location.origin && url.pathname === location.pathname && url.search === location.search;
-
-      if (isSamePage && link.getAttribute('href').includes('#')) {
+      if (isSamePage) {
         closeDialog();
       }
     });
