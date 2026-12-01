@@ -33,6 +33,7 @@
   block-size: 59px;
   padding-inline: calc(27 * var(--fluid-ratio-min));
   background-color: var(--background-base);
+  box-shadow: var(--shadow-header);
 }
 
 .l-header__inner {
@@ -135,11 +136,6 @@
   z-index: var(--default-z-index);
   position: relative;
   margin-block-start: 59px;
-}
-
-.l-main--404 {
-  inline-size: calc(714 * var(--fluid-ratio-min));
-  margin: 59px auto;
 }
 
 /* footer */
@@ -332,6 +328,37 @@
   mask-size: contain;
 }
 
+.c-return-button {
+  z-index: var(--front-z-index);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: calc(10 * var(--fluid-ratio-min));
+  inline-size: calc(650 * var(--fluid-ratio-min));
+  margin-inline: auto;
+  aspect-ratio: 650/136;
+  background-color: var(--color-grayscale-400);
+  border: 2px solid var(--background-base);
+  border-radius: var(--rounded-xxl);
+  box-shadow: var(--shadow-cta-sp);
+  font-weight: var(--font-bold);
+  font-size: calc(40 / var(--layout-width-min) * 100cqi);
+  color: var(--color-grayscale-0);
+  letter-spacing: var(--tracking-medium);
+}
+
+.c-return-button::after {
+  content: '';
+  display: block;
+  inline-size: calc(37 / 650 * 100%);
+  aspect-ratio: 1;
+  margin-block-start: calc(6 / 650 * 100%);
+  background-color: var(--background-base);
+  clip-path: polygon(50% 88%, 0% 0%, 100% 0%);
+}
+
+
 @media screen and (max-width: 767px) {
   .l-nav__list-link::after {
     content: '';
@@ -409,11 +436,6 @@
 
   .l-main {
     margin-block-start: 71px;
-  }
-
-  .l-main--404 {
-    inline-size: min(calc(980 * var(--fluid-ratio-max)), 980px);
-    margin-block: 71px;
   }
 
   /* footer */
@@ -572,6 +594,14 @@
     inset-block-start: calc(15 / 39 * 100%);
     inset-inline-start: calc(10 / 39 * 100%);
   }
+
+  .c-return-button {
+    inline-size: min(calc(481 * var(--fluid-ratio-max)), 481px);
+    aspect-ratio: 481/90;
+    font-size: min(calc(29 * var(--fluid-ratio-max)), calc(29 * var(--rem-ratio)));
+    box-shadow: var(--shadow-cta-pc);
+    transition: translate .2s ease, box-shadow .2s ease;
+  }
 }
 
 @media (hover: hover) {
@@ -604,5 +634,10 @@
 
   .l-footer__textarea-link:hover {
     text-decoration: underline;
+  }
+
+  .c-return-button:hover {
+    translate: 0 4.55px;
+    box-shadow: none;
   }
 }

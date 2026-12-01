@@ -492,7 +492,7 @@
 /* reason */
 .p-top__section--reason {
   padding-block: calc(77 * var(--fluid-ratio-min)) calc(66 * var(--fluid-ratio-min));
-  background: var(--gradiend-vertical-pink);
+  background: var(--gradient-vertical-pink);
   container-type: inline-size;
 }
 
@@ -821,7 +821,7 @@
 /* flow */
 .p-top__section--flow {
   padding-block: calc(84 * var(--fluid-ratio-min)) calc(64 * var(--fluid-ratio-min));
-  background: var(--gradiend-vertical-purple);
+  background: var(--gradient-vertical-purple);
 }
 
 .p-flow__list {

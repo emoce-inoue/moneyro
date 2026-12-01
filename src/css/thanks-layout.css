@@ -1,6 +1,6 @@
 .p-thanks__info {
   padding-block: calc(76 * var(--fluid-ratio-min));
-  background: var(--gradiend-vertical-thanks);
+  background: var(--gradient-vertical-thanks);
 }
 
 .p-thanks__hero {
@@ -199,7 +199,7 @@
 .p-thanks__request-content {
   position: relative;
   inline-size: calc(695 * var(--fluid-ratio-min));
-  margin: calc(40 * var(--fluid-ratio-min)) auto 0;
+  margin: calc(40 * var(--fluid-ratio-min)) auto calc(60 * var(--fluid-ratio-min));
   padding-block: calc(35 * var(--fluid-ratio-min)) calc(55 * var(--fluid-ratio-min));
   background-color: var(--background-base);
   border-radius: var(--rounded-sl);
@@ -258,35 +258,6 @@
   font-weight: var(--font-bold);
   color: var(--color-bluescale-800);
   text-decoration: underline;
-}
-
-.p-thanks__request-button {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  column-gap: calc(10 * var(--fluid-ratio-min));
-  inline-size: calc(650 * var(--fluid-ratio-min));
-  margin: calc(60 * var(--fluid-ratio-min)) auto 0;
-  aspect-ratio: 650/136;
-  background-color: var(--color-grayscale-400);
-  border: 2px solid var(--background-base);
-  border-radius: var(--rounded-xxl);
-  box-shadow: var(--shadow-cta-sp);
-  font-weight: var(--font-bold);
-  font-size: calc(40 / var(--layout-width-min) * 100cqi);
-  color: var(--color-grayscale-0);
-  letter-spacing: var(--tracking-medium);
-}
-
-.p-thanks__request-button::after {
-  content: '';
-  display: block;
-  inline-size: calc(37 / 650 * 100%);
-  aspect-ratio: 1;
-  margin-block-start: calc(6 / 650 * 100%);
-  background-color: var(--background-base);
-  clip-path: polygon(50% 88%, 0% 0%, 100% 0%);
 }
 
 @media screen and (min-width: 768px) {
@@ -411,7 +382,7 @@
 
   .p-thanks__request-content {
     inline-size: min(calc(846 * var(--fluid-ratio-max)), 846px);
-    margin-block-start: min(calc(23 * var(--fluid-ratio-max)), 23px);
+    margin-block: min(calc(23 * var(--fluid-ratio-max)), 23px) min(calc(52 * var(--fluid-ratio-max)), 52px);;
     padding-block: min(calc(25 * var(--fluid-ratio-max)), 25px) min(calc(34 * var(--fluid-ratio-max)), 34px);
     border-radius: var(--rounded-lg);
   }
@@ -447,13 +418,5 @@
 
   .p-thanks__request-list-link {
     pointer-events: none;
-  }
-
-  .p-thanks__request-button {
-    inline-size: min(calc(481 * var(--fluid-ratio-max)), 481px);
-    aspect-ratio: 481/90;
-    margin-block-start: min(calc(52 * var(--fluid-ratio-max)), 52px);
-    font-size: min(calc(29 * var(--fluid-ratio-max)), calc(29 * var(--rem-ratio)));
-    box-shadow: var(--shadow-cta-pc);
   }
 }

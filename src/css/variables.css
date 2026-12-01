@@ -73,6 +73,7 @@
   --color-browonscale-0: #f0ecd5;
   --color-browonscale-100: #887a50;
   --color-browonscale-200: #523e00;
+  --color-purplescale-0: #a398c9;
   --background-base: var(--color-grayscale-0);
   --shadow-cta-sp: 0 calc(4.55px / 2) calc(4.55px / 2) rgb(0 0 0 / 16%);
   --shadow-cta-pc: 0 4.55px 4.55px rgb(0 0 0 / 16%);
@@ -97,11 +98,13 @@
   --shadow-qa: calc(3.51px/2) calc(3.51px/2) calc(12.27px/2) rgb(188 173 152 / 100%);
   --shadow-thanks-steps: 0 3px 15px rgb(232 222 255 / 100%);
   --shadow-thanks-request: 0 3px 15px rgb(0 121 214 / 20%);
+  --shadow-header: 0 3.65px 37.38px 2.74px rgb(0 0 0 / 6%);
   --gradient-vertical-blue: linear-gradient(180deg, rgb(226 244 255 / 100%), rgb(125 216 255 / 100%));
-  --gradiend-vertical-pink: linear-gradient(135deg, rgb(255 255 255 / 100%) 0%, rgb(239 247 255 / 100%) 35%, rgb(241 233 255 / 100%) 65%, rgb(253 234 244 / 100%) 100%);
-  --gradiend-vertical-purple: linear-gradient(180deg, rgb(255 255 255 / 100%) 0%, rgb(231 243 255 / 100%) 25%, rgb(226 218 255 / 100%) 68%, rgb(247 233 250 / 100%) 100%);
-  --gradiend-vertical-yellow: linear-gradient(-135deg, rgb(255 255 242 / 100%) 0%, rgb(255 242 195 / 100%) 100%);
-  --gradiend-vertical-thanks: linear-gradient(25deg, rgb(255 255 255 / 100%) 0%, rgb(231 243 255 / 100%) 25%, rgb(226 218 255 / 100%) 68%, rgb(247 233 250 / 100%) 100%);
+  --gradient-vertical-pink: linear-gradient(135deg, rgb(255 255 255 / 100%) 0%, rgb(239 247 255 / 100%) 35%, rgb(241 233 255 / 100%) 65%, rgb(253 234 244 / 100%) 100%);
+  --gradient-vertical-purple: linear-gradient(180deg, rgb(255 255 255 / 100%) 0%, rgb(231 243 255 / 100%) 25%, rgb(226 218 255 / 100%) 68%, rgb(247 233 250 / 100%) 100%);
+  --gradient-vertical-yellow: linear-gradient(-135deg, rgb(255 255 242 / 100%) 0%, rgb(255 242 195 / 100%) 100%);
+  --gradient-vertical-thanks: linear-gradient(25deg, rgb(255 255 255 / 100%) 0%, rgb(231 243 255 / 100%) 25%, rgb(226 218 255 / 100%) 68%, rgb(247 233 250 / 100%) 100%);
+  --gradient-404:radial-gradient(circle at 15% 20%, rgb(255 252 250 / 100%) 0%, transparent 35%), radial-gradient(circle at 80% 15%, rgb(221 208 255 / 88%) 0%, transparent 32%), radial-gradient(circle at 20% 85%, rgb(255 225 229 / 65%) 0%, transparent 38%), radial-gradient(circle at 75% 75%, rgb(198 228 255 / 100%) 0%, transparent 30%), radial-gradient(circle at 50% 50%, rgb(255 252 250 / 100%) 0%, transparent 60%);
   --font-base: var(--color-grayscale-500);
   --underline-base: color-mix(in srgb, currentcolor, transparent 40%);
 
