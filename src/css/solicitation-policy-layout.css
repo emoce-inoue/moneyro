@@ -10,7 +10,7 @@
 }
 
 .p-solicitation-policy__title {
-  font-size: calc(53 * var(--fluid-ratio-min));
+  font-size: calc(51 * var(--fluid-ratio-min));
 }
 
 .p-solicitation-policy__list {

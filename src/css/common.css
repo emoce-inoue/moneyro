@@ -137,6 +137,11 @@
   margin-block-start: 59px;
 }
 
+.l-main--404 {
+  inline-size: calc(714 * var(--fluid-ratio-min));
+  margin: 59px auto;
+}
+
 /* footer */
 .l-footer {
   --footer-inner-width: 714;
@@ -404,6 +409,11 @@
 
   .l-main {
     margin-block-start: 71px;
+  }
+
+  .l-main--404 {
+    inline-size: min(calc(980 * var(--fluid-ratio-max)), 980px);
+    margin-block: 71px;
   }
 
   /* footer */

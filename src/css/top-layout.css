@@ -159,7 +159,7 @@
 .p-top__hero-works-heading {
   margin-block-start: calc(5 * var(--fluid-ratio-min));
   font-weight: var(--font-exbold);
-  font-size: calc(32 / 750 * 100cqi);
+  font-size: calc(32 / var(--layout-width-min) * 100cqi);
   color: var(--color-grayscale-0);
   text-align: center;
   letter-spacing: var(--tracking-relaxed);
@@ -167,7 +167,7 @@
 
 .p-top__hero-works-number {
   font-family: var(--font-quick);
-  font-size: calc(117 / 750 * 100cqi);
+  font-size: calc(117 / var(--layout-width-min) * 100cqi);
   font-weight: var(--font-bold);
   color: var(--color-grayscale-0);
   letter-spacing: var(--tracking-tighter);
@@ -184,22 +184,22 @@
 .p-top__hero-works-number-small {
   margin-inline-start: calc(10 * var(--fluid-ratio-min));
   font-weight: var(--font-mplus);
-  font-size: calc(25 / 750 * 100cqi);
+  font-size: calc(25 / var(--layout-width-min) * 100cqi);
   line-height: 1.2;
 }
 
 .p-top__hero-works-number-medium {
-  font-size: calc(40 / 750 * 100cqi);
+  font-size: calc(40 / var(--layout-width-min) * 100cqi);
 }
 
 .p-top__hero-works-number-large {
-  font-size: calc(58 / 750 * 100cqi);
+  font-size: calc(58 / var(--layout-width-min) * 100cqi);
 }
 
 .p-top__hero-works-note {
   z-index: var(--front-z-index);
   position: relative;
-  font-size: calc(20 / 750 * 100cqi);
+  font-size: calc(20 / var(--layout-width-min) * 100cqi);
   font-weight: var(--font-bold);
   color: var(--color-grayscale-0);
   text-align: center;
@@ -1209,13 +1209,13 @@
 
 .p-voice__heading-main {
   font-weight: var(--font-bold);
-  font-size: calc(28 / 750 * 100cqi);
+  font-size: calc(28 / var(--layout-width-min) * 100cqi);
   text-align: center;
 }
 
 .p-voice__heading-sub {
   margin-block-start: calc(17 * var(--fluid-ratio-min));
-  font-size: calc(22 / 750 * 100cqi);
+  font-size: calc(22 / var(--layout-width-min) * 100cqi);
   text-align: center;
 }
 
@@ -2374,12 +2374,12 @@
   }
 
   .p-voice__heading-main {
-    font-size: calc(28 / 1440 * 100cqi);
+    font-size: min(calc(28 / 1440 * 100cqi), calc(28 * var(--rem-ratio)));
   }
 
   .p-voice__heading-sub {
     margin-block-start: min(calc(15 * var(--fluid-ratio-max)), 15px);
-    font-size: calc(14 / 1440 * 100cqi);
+    font-size: min(calc(14 / 1440 * 100cqi), calc(14 * var(--rem-ratio)));
   }
 
   .p-voice__list {
