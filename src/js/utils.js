@@ -27,7 +27,6 @@ document.addEventListener('DOMContentLoaded', () => {
     defaultObserver.observe(target);
   });
 
-
   const links = document.querySelectorAll('.js-scroll-link');
 
   links.forEach((link) => {

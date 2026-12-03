@@ -19,7 +19,7 @@
 /* stylelint-enable selector-max-id, declaration-no-important */
 
 html {
-  scroll-padding-top: 59px
+  scroll-padding-top: 59px;
 }
 
 .f-quick {
@@ -382,7 +382,7 @@ html {
 
 @media screen and (min-width: 768px) {
   html {
-    scroll-padding-top: 71px
+    scroll-padding-top: 71px;
   }
 
   .l-header {
