@@ -27,28 +27,44 @@ document.addEventListener('DOMContentLoaded', () => {
     defaultObserver.observe(target);
   });
 
-  const anchorLink = document.querySelector('.js-anchor-link');
-  if (anchorLink) {
-    const anchorLinkHeight = anchorLink.offsetHeight;
-    const links = document.querySelectorAll('.js-scroll-link');
-    links.forEach((link) => {
-      link.addEventListener('click', (event) => {
-        event.preventDefault();
-        const targetId = link.getAttribute('href').substring(1);
-        if (targetId === '') {
-          window.scrollTo({
-            top: 0,
-            behavior: 'smooth',
-          });
+  const links = document.querySelectorAll('.js-scroll-link');
+
+  links.forEach((link) => {
+    link.addEventListener('click', (event) => {
+      const isSamePage = link.origin === location.origin && link.pathname === location.pathname && link.search === location.search;
+
+      if (!isSamePage) {
+        return;
+      }
+
+      const targetId = link.hash.substring(1);
+
+      if (targetId === '') {
+        if (!link.getAttribute('href').includes('#')) {
           return;
         }
-        const targetElement = document.getElementById(targetId);
-        const targetPosition = targetElement.getBoundingClientRect().top + window.scrollY - anchorLinkHeight;
+
+        event.preventDefault();
+
         window.scrollTo({
-          top: targetPosition,
+          top: 0,
           behavior: 'smooth',
         });
+        return;
+      }
+
+      const targetElement = document.getElementById(targetId);
+
+      if (!targetElement) {
+        return;
+      }
+
+      event.preventDefault();
+
+      targetElement.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start',
       });
     });
-  }
+  });
 });

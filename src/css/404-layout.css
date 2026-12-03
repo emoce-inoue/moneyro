@@ -1,0 +1,75 @@
+.p-404__wrapper {
+  position: relative;
+  padding-block: calc(70 * var(--fluid-ratio-min));
+  container-type: inline-size;
+}
+
+.p-404__wrapper::before {
+  content: '';
+  z-index: var(--default-z-index);
+  position: absolute;
+  inset: 0;
+  min-block-size: 100svh;
+  background: var(--gradient-404);
+}
+
+.p-404__logo {
+  z-index: var(--front-z-index);
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  inline-size: calc(200 * var(--fluid-ratio-min));
+  aspect-ratio: 1;
+  margin-inline: auto;
+  background-color: var(--background-base);
+  border: 6px solid var(--color-purplescale-0);
+  border-radius: var(--rounded-full);
+  font-family: var(--font-quick);
+  font-weight: var(--font-bold);
+  font-size: calc(66 / var(--layout-width-min) * 100cqi);
+  color: var(--color-purplescale-0);
+}
+
+.p-404__title {
+  z-index: var(--front-z-index);
+  position: relative;
+  margin-block-start: calc(50 * var(--fluid-ratio-min));
+  font-weight: var(--font-medium);
+  font-size: calc(40 / var(--layout-width-min) * 100cqi);
+  color: var(--color-grayscale-500);
+  text-align: center;
+  letter-spacing: var(--tracking-relaxed);
+}
+
+.p-404__text {
+  z-index: var(--front-z-index);
+  position: relative;
+  margin-block: calc(40 * var(--fluid-ratio-min)) calc(55 * var(--fluid-ratio-min));
+  font-size: calc(30 / var(--layout-width-min) * 100cqi);
+  color: var(--color-grayscale-500);
+  text-align: center;
+  letter-spacing: var(--tracking-relaxed);
+}
+
+@media screen and (min-width: 768px) {
+  .p-404__wrapper {
+    padding-block: min(calc(59 * var(--fluid-ratio-max)), 59px) min(calc(79 * var(--fluid-ratio-max)), 79px);
+  }
+
+  .p-404__logo {
+    inline-size: min(calc(129 * var(--fluid-ratio-max)), 129px);
+    border-width: 9px;
+    font-size: min(calc(49 / var(--layout-width-max) * 100cqi), calc(49 * var(--rem-ratio)));
+  }
+
+  .p-404__title {
+    margin-block-start: min(calc(34 * var(--fluid-ratio-max)), 34px);
+    font-size: min(calc(22 / var(--layout-width-max) * 100cqi), calc(22 * var(--rem-ratio)));
+  }
+
+  .p-404__text {
+    margin-block: min(calc(19 * var(--fluid-ratio-max)), 19px) min(calc(34 * var(--fluid-ratio-max)), 34px);
+    font-size: min(calc(16 / var(--layout-width-max) * 100cqi), calc(16 * var(--rem-ratio)));
+  }
+}

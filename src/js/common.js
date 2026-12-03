@@ -66,9 +66,13 @@ const triggerMenu = () => {
   openButton.addEventListener('click', openDialog);
   closeButton.addEventListener('click', closeDialog);
 
-  dialog.querySelectorAll('a').forEach((link) => {
+  dialog.querySelectorAll('a[href*="#"]').forEach((link) => {
     link.addEventListener('click', () => {
-      closeDialog();
+      const isSamePage = link.origin === location.origin && link.pathname === location.pathname && link.search === location.search && link.hash !== '';
+
+      if (isSamePage) {
+        closeDialog();
+      }
     });
   });
 
@@ -79,14 +83,28 @@ const triggerCta = () => {
   if (isSP) {
     const cta = document.querySelector('.p-top__cta');
     const hero = document.querySelector('.p-top__hero');
+    const footer = document.querySelector('.l-footer');
 
-    if (!cta || !hero) {
+    if (!cta || !hero || !footer) {
       return;
     }
 
+    let isHeroVisible = false;
+    let isFooterVisible = false;
+
     const observer = new IntersectionObserver(
-      ([entry]) => {
-        cta.classList.toggle('p-top__cta--active', !entry.isIntersecting);
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.target === hero) {
+            isHeroVisible = entry.isIntersecting;
+          }
+
+          if (entry.target === footer) {
+            isFooterVisible = entry.isIntersecting;
+          }
+        });
+
+        cta.classList.toggle('p-top__cta--active', !isHeroVisible && !isFooterVisible);
       },
       {
         threshold: 0,
@@ -94,6 +112,7 @@ const triggerCta = () => {
     );
 
     observer.observe(hero);
+    observer.observe(footer);
   }
 };
 

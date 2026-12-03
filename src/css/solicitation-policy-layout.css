@@ -1,7 +1,3 @@
-.p-solicitation-policy__wrapper {
-  /* background-color: var(--color-bluescale-0); */
-}
-
 .p-solicitation-policy__content {
   inline-size: calc(695 * var(--fluid-ratio-min));
   margin-inline: auto;
@@ -10,7 +6,7 @@
 }
 
 .p-solicitation-policy__title {
-  font-size: calc(53 * var(--fluid-ratio-min));
+  font-size: calc(51 * var(--fluid-ratio-min));
 }
 
 .p-solicitation-policy__list {
