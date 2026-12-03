@@ -222,7 +222,7 @@ html {
   justify-content: center;
   align-items: center;
   inline-size: min(calc(677 * var(--fluid-ratio-min)), 339px);
-  aspect-ratio: 677 / 100;
+  aspect-ratio: 677 / 110;
   margin-inline: auto;
   background-color: var(--color-orangescale-0);
   border-radius: var(--rounded-xxl);
