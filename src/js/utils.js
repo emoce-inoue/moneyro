@@ -27,53 +27,45 @@ document.addEventListener('DOMContentLoaded', () => {
     defaultObserver.observe(target);
   });
 
-  const anchorLink = document.querySelector('.js-anchor-link');
 
-  if (anchorLink) {
-    const anchorLinkHeight = anchorLink.offsetHeight;
-    const links = document.querySelectorAll('.js-scroll-link');
+  const links = document.querySelectorAll('.js-scroll-link');
 
-    links.forEach((link) => {
-      link.addEventListener('click', (event) => {
-        const url = new URL(link.href);
+  links.forEach((link) => {
+    link.addEventListener('click', (event) => {
+      const isSamePage = link.origin === location.origin && link.pathname === location.pathname && link.search === location.search;
 
-        // 別ページへのリンクは通常どおり遷移
-        if (url.origin !== location.origin || url.pathname !== location.pathname || url.search !== location.search) {
-          return;
-        }
+      if (!isSamePage) {
+        return;
+      }
 
-        const targetId = url.hash.substring(1);
+      const targetId = link.hash.substring(1);
 
-        if (targetId === '') {
-          if (!link.getAttribute('href').includes('#')) {
-            return;
-          }
-
-          event.preventDefault();
-
-          window.scrollTo({
-            top: 0,
-            behavior: 'smooth',
-          });
-          return;
-        }
-
-        const targetElement = document.getElementById(targetId);
-
-        // 対象の要素が存在しない場合は処理しない
-        if (!targetElement) {
+      if (targetId === '') {
+        if (!link.getAttribute('href').includes('#')) {
           return;
         }
 
         event.preventDefault();
 
-        const targetPosition = targetElement.getBoundingClientRect().top + window.scrollY - anchorLinkHeight;
-
         window.scrollTo({
-          top: targetPosition,
+          top: 0,
           behavior: 'smooth',
         });
+        return;
+      }
+
+      const targetElement = document.getElementById(targetId);
+
+      if (!targetElement) {
+        return;
+      }
+
+      event.preventDefault();
+
+      targetElement.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start',
       });
     });
-  }
+  });
 });
