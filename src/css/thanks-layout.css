@@ -91,6 +91,10 @@
   letter-spacing: var(--tracking-relaxed);
 }
 
+.p-steps__list-text-highlight {
+  font-weight: var(--font-bold);
+}
+
 .p-steps__contact {
   margin-block: calc(40 / 695 * 100%);
 }
