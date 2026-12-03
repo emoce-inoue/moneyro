@@ -18,6 +18,10 @@
 }
 /* stylelint-enable selector-max-id, declaration-no-important */
 
+html {
+  scroll-padding-top: 59px
+}
+
 .f-quick {
   font-family: Quicksand, sans-serif;
 }
@@ -100,7 +104,7 @@
   content: '';
   inline-size: 17px;
   aspect-ratio: 1;
-  background: url('../images/common/icon-close.svg') no-repeat 50% 50% / 100% auto;
+  background: url('../images/parts/icon-close.svg') no-repeat 50% 50% / 100% auto;
 }
 
 .l-menu__content {
@@ -234,7 +238,7 @@
   inset-inline-start: calc(42 / 677 * 100%);
   inline-size: calc(46 / 677 * 100%);
   aspect-ratio: 46 / 49;
-  background: url('../images/common/icon-calendar.webp') no-repeat 50% 50% / 100% auto;
+  background: url('../images/parts/icon-calendar.webp') no-repeat 50% 50% / 100% auto;
   translate: 0 -50%;
 }
 
@@ -264,7 +268,7 @@
   inline-size: calc(29 / 57 * 100%);
   aspect-ratio: 29 / 18;
   background-color: var(--color-orangescale-0);
-  mask-image: url('../images/common/icon-bottom-arrow.svg');
+  mask-image: url('../images/parts/icon-bottom-arrow.svg');
   mask-repeat: no-repeat;
   mask-position: center;
   mask-size: contain;
@@ -292,7 +296,7 @@
   inset-inline-start: calc(18 / 459 * 100%);
   inline-size: calc(46 / 459 * 100%);
   aspect-ratio: 1;
-  background: url('../images/top/icon-catch.webp') no-repeat 50% 50% / 100% auto;
+  background: url('../images/parts/icon-catch.webp') no-repeat 50% 50% / 100% auto;
   translate: 0 -50%;
 }
 
@@ -322,7 +326,7 @@
   inline-size: calc(23 / 45 * 100%);
   aspect-ratio: 23 / 14;
   background-color: var(--background-base);
-  mask-image: url('../images/common/icon-bottom-arrow.svg');
+  mask-image: url('../images/parts/icon-bottom-arrow.svg');
   mask-repeat: no-repeat;
   mask-position: center;
   mask-size: contain;
@@ -367,7 +371,7 @@
     inset-inline-end: calc(12 / 654 * 100%);
     inline-size: calc(11 / 654 * 100%);
     aspect-ratio: 11 / 21;
-    background: url('../images/common/icon-right-arrow.svg') no-repeat 50% 50% / 100% auto;
+    background: url('../images/parts/icon-right-arrow.svg') no-repeat 50% 50% / 100% auto;
     translate: 0 -50%;
   }
 
@@ -377,6 +381,10 @@
 }
 
 @media screen and (min-width: 768px) {
+  html {
+    scroll-padding-top: 71px
+  }
+
   .l-header {
     block-size: 71px;
     padding-inline: calc(27 * var(--fluid-ratio-max));

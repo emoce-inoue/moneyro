@@ -138,7 +138,7 @@
   aspect-ratio: 1;
   margin-block-start: calc(7 / 650 * 100%);
   background-color: var(--background-base);
-  mask-image: url('../images/thanks/steps-icon-tel.svg');
+  mask-image: url('../images/parts/steps-icon-tel.svg');
   mask-repeat: no-repeat;
   mask-position: center;
   mask-size: contain;
