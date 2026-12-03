@@ -118,3 +118,9 @@
     font-size: calc(16 / 981 * 100cqi);
   }
 }
+
+@media (hover: hover) {
+  .p-solicitation-policy__list-link:hover {
+    text-decoration: none;
+  }
+}

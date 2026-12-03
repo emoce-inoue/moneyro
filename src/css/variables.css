@@ -78,7 +78,7 @@
   --shadow-cta-sp: 0 calc(4.55px / 2) calc(4.55px / 2) rgb(0 0 0 / 16%);
   --shadow-cta-pc: 0 4.55px 4.55px rgb(0 0 0 / 16%);
   --shadow-hero-circle: 0 calc(5.54px/2) calc(31.86px/2) rgb(0 121 214 / 100%);
-  --shadow-hero-works: 0 calc(8.78px/2) calc(30.74px/2) rgb(0 121 214 / 100%);
+  --shadow-hero-works: 0 6.39px 9.37px rgb(0 121 214 / 100%);
   --shadow-outro-inner: inset calc(-16.21px/2) calc(-12.61px/2) calc(7.2px/2) rgb(231 244 255 / 100%);
   --shadow-reason-inner-bottom: inset calc(-10.3px/2) calc(-8.01px/2) calc(4.58px/2) rgb(255 250 228 / 100%);
   --shadow-reason-inner-top: inset calc(8.01px/2) calc(9.16px/2) calc(14.66px/2) rgb(255 248 219 / 20%);
