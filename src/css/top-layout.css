@@ -360,6 +360,7 @@
 }
 
 .p-worries__message {
+  position: relative;
   margin-block-start: calc(37 * var(--fluid-ratio-min));
   container-type: inline-size;
 }
@@ -391,6 +392,7 @@
 
 .p-worries__outro {
   position: relative;
+  margin-block-start: calc(43 * var(--fluid-ratio-min));
   background: url('../images/parts/blue-bg-sp.webp') no-repeat 50% 0 / cover;
 }
 
@@ -399,7 +401,6 @@
   display: block;
   inline-size: 100%;
   aspect-ratio: 750 / 152;
-  margin-block-start: calc(43 * var(--fluid-ratio-min));
   clip-path: polygon(50% 84%, 0% 0%, 100% 0%);
   background-color: var(--color-bluescale-200);
 }
@@ -1334,7 +1335,7 @@
 }
 
 .p-top__section--contact {
-  padding-block: calc(93 * var(--fluid-ratio-min)) calc(82 * var(--fluid-ratio-min));
+  padding-block: calc(93 * var(--fluid-ratio-min)) calc(60 * var(--fluid-ratio-min));
 }
 
 @media screen and (max-width: 767px) {
@@ -1701,7 +1702,10 @@
   }
 
   .p-worries__message {
+    z-index: var(--front-z-index);
     margin-block-start: calc(29 * var(--fluid-ratio-max));
+    padding-block-end: calc(1 * var(--fluid-ratio-max));
+    background-color: var(--color-bluescale-200);
   }
 
   .p-worries__message-text {
@@ -1717,32 +1721,33 @@
 
   .p-worries__message-highlight {
     position: relative;
-    margin-inline-start: calc(5 * var(--fluid-ratio-max));
+    margin-inline-start: min(calc(5 * var(--fluid-ratio-max)), 5px);
     font-size: min(calc(41 / var(--layout-width-max) * 100cqi), calc(41 * var(--rem-ratio)));
     line-height: var(--leading-initial);
   }
 
   .p-worries__message-highlight::after {
     position: absolute;
-    inset-inline-end: calc(-93 * var(--fluid-ratio-max));
+    inset-inline-end: max(calc(-92 * var(--fluid-ratio-max)), -92px);
     inset-block-end: 0;
     inline-size: min(calc(103 * var(--fluid-ratio-max)), 103px);
   }
 
   .p-worries__outro {
+    z-index: var(--default-z-index);
+    margin-block-start: min(calc(-25 * var(--fluid-ratio-max)), -25px);
     background-position: 0% 70%;
     background-size: 100% auto;
     background-image: url('../images/parts/blue-bg-pc.webp');
   }
 
   .p-worries__outro::before {
-    aspect-ratio: 1400/155;
-    margin-block-start: calc(-1 * var(--fluid-ratio-max));
-    clip-path: polygon(50% 83%, 0% 0%, 100% 0%);
+    aspect-ratio: 1400/173;
+    clip-path: polygon(50% 100%, 100% 20%, 100% 0%, 0% 0%, 0% 20%);
   }
 
   .p-worries__outro-inner {
-    padding-block: min(calc(30 * var(--fluid-ratio-max)), 30px) min(calc(70 * var(--fluid-ratio-max)), 70px);
+    padding-block: min(calc(70 * var(--fluid-ratio-max)), 70px);
   }
 
   .p-worries__outro-content {
@@ -2263,7 +2268,8 @@
 
   .p-fp__list-illust-tag {
     inline-size: 100%;
-    aspect-ratio: 208/44;
+    aspect-ratio: 208 / 44;
+    margin-block-start: calc(-37 / 208 * 100%);
   }
 
   .p-fp__list-illust-tag-text {
@@ -2447,6 +2453,6 @@
 
   /* contact */
   .p-top__section--contact {
-    padding-block: min(calc(78 * var(--fluid-ratio-min)), 78px) min(calc(70 * var(--fluid-ratio-min)), 70px);
+    padding-block: min(calc(78 * var(--fluid-ratio-min)), 78px) min(calc(39 * var(--fluid-ratio-min)), 39px);
   }
 }
